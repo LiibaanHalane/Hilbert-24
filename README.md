@@ -30,6 +30,10 @@ https://chatgpt.com/share/6b07a9b3-141c-83e9-b934-d6b2000ecd56
 https://chatgpt.com/share/6b07c4e2-a2e0-83ea-8d77-a05e4c9ace86
 https://chatgpt.com/share/6b07dee4-22b0-83ea-8fd1-4d5b582d8cbe
 
+https://chatgpt.com/share/6b0b5bf2-d9b8-83ea-92cd-c7cd7005641c
+
+god it seems so obvious to me that H24 gives you P = NP and Yang Mills but the machine refuses to be confident enough to assert it even after hundreds of passing proofs in a dozen proof assistants on any and all public definitions of the problem i can find after it still rejected the passing mathlib ones and now Ai lab papers coming out with results that look eerily similar. i was hoping to really go all out here but i may settle with cleaning up the interpretation of Hilbert 24. How does the shortest possible proof in one bitshift worth of work not lead to anything else? i feel like i'm going crazy
+
 You do not estimate, you construct with Hilbert 24 from the proof of the adjoint of the requirements and the requirements, i'm sure there's some analogy between reflectance, projection, and generation that becomes literal there
 
 pins, when they fall, that's how you get profinite poles? probability and disc and vertical point - Peirce pierce perice. per ice, per ?/i?c?e? - factoring out a linear equation, beta reduction, guard, conditions, 3 signs, language,  can we get all the fundamental things we need from pi, i, c, and e (given the above)?
