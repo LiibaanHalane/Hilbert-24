@@ -1,0 +1,62 @@
+{
+  "sources/A_New_Light_Direct_Witness_Measure_and_Clock.pdf": {
+    "bytes": 1300441,
+    "sha256": "5c3d1e6be9b6ccde091734930d00dc3b2c84f1d2608b2f0a232ea5fc58bc4547"
+  },
+  "sources/Canonical_Proof_Cylinders_H24_Reconciled(1).pdf": {
+    "bytes": 946844,
+    "sha256": "e6cd20929d5f4f26ba5d5f76f1282515a878bcf6df0716fe84f744e2d1f3f16d"
+  },
+  "sources/Canonical_Proof_Cylinders_H24_Reconciled(2).pdf": {
+    "bytes": 903115,
+    "sha256": "928ceee19cc1d6901b292d6c59891cbd7ce43a280fb14dbf57bfa8786036c901"
+  },
+  "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf": {
+    "bytes": 946844,
+    "sha256": "e4d51918b630965f63ad66aae1b95e459dc79747de4f0c31a5027a2493b2f677"
+  },
+  "sources/Golay_Fresnel_H24_Collected(1).pdf": {
+    "bytes": 842221,
+    "sha256": "e4c145459d15111f2b1e5b24867727329960f155f94cecbf5151421950e0bf68"
+  },
+  "sources/H24_Browser_Proof_Inspection.html": {
+    "bytes": 3592851,
+    "sha256": "aa37b0652c0cba41706e340e47fa013f6de9428638ac4fe8de460276f7f66b77"
+  },
+  "sources/H24_Implementation_Guide_Reconciled.pdf": {
+    "bytes": 603969,
+    "sha256": "0dac77e21fd9c1dec8aae36b2456ad3e38da209d9f7ddcc7f91afb25a2926999"
+  },
+  "sources/H24_Independent_Proof_Atlas.xlsx": {
+    "bytes": 503232,
+    "sha256": "705f9353e5cc9266df46807d095b5f4657f207c043a5702e8e469df1b5fcef31"
+  },
+  "sources/H24_Twenty_Proofs_and_Cech_Descent.md": {
+    "bytes": 45797,
+    "sha256": "f00ddd1e548702303a872e6e6f033bd75c7f1d02bcd0c8644d11f46a349f03ba"
+  },
+  "sources/Programme_Mandatory_Entry.lean": {
+    "bytes": 779797,
+    "sha256": "1e8b6d6374b88a5e61de3e02df81d3f319a25dfa85083af16f769531fb354e4e"
+  },
+  "sources/Recent_Hets_YM_Recovery.txt": {
+    "bytes": 13382,
+    "sha256": "bf093a45d1b5f7acdb3bf2f95d44715fcc52a9ab72821599c746299b0cff9184"
+  },
+  "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt": {
+    "bytes": 222901,
+    "sha256": "7d6e475a56c70f4f44e2577664faa6b77439022bf909cf363873eca18f17f90b"
+  },
+  "sources/The_Crochet_Theorem.pdf": {
+    "bytes": 687058,
+    "sha256": "5a2bf3b53487f7db666cbfea4479ed32bf1ed3cdc6b9acdf1f11f30db1fa63f9"
+  },
+  "sources/Torser_Whole_Constructor.het": {
+    "bytes": 112084,
+    "sha256": "c004c54be6134a57023dbab3bf5d314f6bdbfd9e08869e9c7bac95d87be17526"
+  },
+  "sources/YM_H24_Negation_Bayes_Quantum.pdf": {
+    "bytes": 638676,
+    "sha256": "0af697136de2760d1a08085cd9f727643ab6a09427d9f75adee4dd28f8927ba9"
+  }
+}

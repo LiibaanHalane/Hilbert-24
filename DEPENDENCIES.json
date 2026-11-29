@@ -1,0 +1,492 @@
+{
+  "order": [
+    {
+      "id": "I.1",
+      "title": "Witnessed distinction, original institution and bilateral evidence",
+      "depends_on": [],
+      "scope": "source argument",
+      "sources": [
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_belnap",
+          "lines": [
+            512
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "structure Comorphism",
+          "lines": [
+            171
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "structure ExactProofComorphism",
+          "lines": [
+            351
+          ]
+        },
+        {
+          "file": "sources/A_New_Light_Direct_Witness_Measure_and_Clock.pdf",
+          "locator": "\u00a72\u20133"
+        }
+      ]
+    },
+    {
+      "id": "I.2",
+      "title": "Dependent adjoints and Bayesian Gram",
+      "depends_on": [
+        "I.1"
+      ],
+      "scope": "source argument",
+      "sources": [
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_beck_chevalley",
+          "lines": [
+            479
+          ]
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_bayes_dagger",
+          "lines": [
+            523,
+            2494
+          ]
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_euler_moments",
+          "lines": [
+            534
+          ]
+        },
+        {
+          "file": "sources/A_New_Light_Direct_Witness_Measure_and_Clock.pdf",
+          "locator": "\u00a72"
+        }
+      ]
+    },
+    {
+      "id": "I.3",
+      "title": "Question-bearing generator and admitted rules",
+      "depends_on": [
+        "I.1",
+        "I.2"
+      ],
+      "scope": "source argument",
+      "sources": [
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "structure NativeSourceBinding",
+          "lines": [
+            12154
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def sourceTranslated",
+          "lines": [
+            18685
+          ]
+        },
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorems 5.2\u20135.4, 6.2, 8.2, 11.1"
+        }
+      ]
+    },
+    {
+      "id": "II.1",
+      "title": "Stokes energy and proof calibration",
+      "depends_on": [
+        "I.2",
+        "I.3"
+      ],
+      "scope": "source argument and exact finite example",
+      "sources": [
+        {
+          "file": "sources/Torser_Whole_Constructor.het",
+          "locator": "spec CalibrationSteps",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "file": "sources/Torser_Whole_Constructor.het",
+          "locator": "spec HCProofData",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_h24_calibration",
+          "lines": [
+            765
+          ]
+        },
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorem 5.2"
+        }
+      ]
+    },
+    {
+      "id": "II.2",
+      "title": "Cayley, Ramanujan, Golay and spectral geometry",
+      "depends_on": [
+        "II.1"
+      ],
+      "scope": "source argument and exact finite computation",
+      "sources": [
+        {
+          "file": "sources/Golay_Fresnel_H24_Collected(1).pdf",
+          "locator": "Four code generators and syndrome geometry"
+        },
+        {
+          "file": "sources/The_Crochet_Theorem.pdf",
+          "locator": "Facet graph, Green operator and Stokes"
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_native_rho",
+          "lines": [
+            545,
+            2459
+          ]
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_gram_dagger",
+          "lines": [
+            556,
+            2469,
+            2474,
+            2484,
+            2499
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II.3",
+      "title": "Tropical H24 minimum and tight proof family",
+      "depends_on": [
+        "I.3",
+        "II.1",
+        "II.2"
+      ],
+      "scope": "proved for stated grammar domains",
+      "sources": [
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorems 5.2\u20135.4"
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem table_attains",
+          "lines": [
+            721
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem tight_iff_minimum",
+          "lines": [
+            880
+          ]
+        },
+        {
+          "file": "sources/Seven_Problem_Operator_Atlas_2026-11-26.txt",
+          "locator": "lc_bellman",
+          "lines": [
+            798
+          ]
+        }
+      ]
+    },
+    {
+      "id": "III.1",
+      "title": "Paracollatz and six-lane polylogarithmic normalization",
+      "depends_on": [
+        "I.3",
+        "II.2"
+      ],
+      "scope": "source argument and exact matrix replay",
+      "sources": [
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorem 3.1; Lemma 8.1"
+        },
+        {
+          "file": "sources/H24_Implementation_Guide_Reconciled.pdf",
+          "locator": "\u00a74"
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def matrixSolver",
+          "lines": [
+            18645
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem originalCertificate_solver",
+          "lines": [
+            18669
+          ]
+        }
+      ]
+    },
+    {
+      "id": "III.2",
+      "title": "Whole proof descent and original substitution",
+      "depends_on": [
+        "II.3",
+        "III.1"
+      ],
+      "scope": "source return theorems",
+      "sources": [
+        {
+          "file": "sources/Torser_Whole_Constructor.het",
+          "locator": "spec CPCSubstitutionReturns",
+          "lines": [
+            1124
+          ]
+        },
+        {
+          "file": "sources/Torser_Whole_Constructor.het",
+          "locator": "spec CPCInterpretationReturns",
+          "lines": [
+            1234
+          ]
+        },
+        {
+          "file": "sources/Torser_Whole_Constructor.het",
+          "locator": "spec CPCBundleReturns",
+          "lines": [
+            1297
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem source_is_matrix_first",
+          "lines": [
+            18702
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem source_exact",
+          "lines": [
+            18708
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem output_exact",
+          "lines": [
+            18728
+          ]
+        }
+      ]
+    },
+    {
+      "id": "III.3",
+      "title": "Original question and independent return",
+      "depends_on": [
+        "III.2"
+      ],
+      "scope": "typed return interface",
+      "sources": [
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def OriginalSeven",
+          "lines": [
+            2784
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "namespace Programme.Main",
+          "lines": [
+            18948
+          ]
+        },
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorem 11.1"
+        }
+      ]
+    },
+    {
+      "id": "P.1",
+      "title": "Constructive all-CNF witness or refutation and shortest code",
+      "depends_on": [
+        "III.3"
+      ],
+      "scope": "source theorem; qualitative minimum",
+      "sources": [
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorem 7.2"
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "namespace Programme.AllCNFElimination",
+          "lines": [
+            16712
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem cnfAnswer_correct",
+          "lines": [
+            16829
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem tag_fuses_all_lifts",
+          "lines": [
+            16776
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P.2",
+      "title": "Uniform original-input operational bound",
+      "depends_on": [
+        "P.1"
+      ],
+      "scope": "not independently instantiated in this dossier",
+      "sources": [
+        {
+          "file": "sources/Canonical_Proof_Cylinders_H24_Reconciled.pdf",
+          "locator": "Theorem 7.1 and quantitative alternatives"
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def UniformNegativeDeadline",
+          "lines": [
+            9272
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P.3",
+      "title": "Original P versus NP",
+      "depends_on": [
+        "P.2"
+      ],
+      "scope": "conditional consumer; endpoint not certified",
+      "sources": [
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def Original_P",
+          "lines": [
+            2746,
+            2780
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem pnp {S : Signature",
+          "lines": [
+            18782
+          ]
+        }
+      ]
+    },
+    {
+      "id": "YM.1",
+      "title": "Same-source continuum, field construction and spectral interface",
+      "depends_on": [
+        "III.3"
+      ],
+      "scope": "source consumers and scoped constructions",
+      "sources": [
+        {
+          "file": "sources/Recent_Hets_YM_Recovery.txt",
+          "locator": "THE ORIGINAL HAMILTONIAN AND ITS DOMAIN ARE CONSTRUCTED",
+          "lines": [
+            44
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "def FullConstructionFields",
+          "lines": [
+            6104
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "structure FullReturnedConstructors",
+          "lines": [
+            6277
+          ]
+        }
+      ]
+    },
+    {
+      "id": "YM.2",
+      "title": "Original four-moment physical Gram certificate or alternative sufficient route",
+      "depends_on": [
+        "YM.1",
+        "II.2"
+      ],
+      "scope": "not independently instantiated for every original group",
+      "sources": [
+        {
+          "file": "sources/YM_H24_Negation_Bayes_Quantum.pdf",
+          "locator": "\u00a7\u00a73\u20135: spectral sign and physical anchors"
+        },
+        {
+          "file": "sources/Recent_Hets_YM_Recovery.txt",
+          "locator": "THE WEAKER SPECTRAL CERTIFICATE",
+          "lines": [
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "id": "YM.3",
+      "title": "Original Yang\u2013Mills return",
+      "depends_on": [
+        "YM.2"
+      ],
+      "scope": "conditional consumer; endpoint not certified",
+      "sources": [
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem returned_original_YM",
+          "lines": [
+            3402
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem returnedFullOriginalYMSchema",
+          "lines": [
+            6314
+          ]
+        },
+        {
+          "file": "sources/Programme_Mandatory_Entry.lean",
+          "locator": "theorem yangMills {S : Signature",
+          "lines": [
+            18802
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Topological order of the argument. Source status is scoped; no uninstantiated target is marked proved."
+}
