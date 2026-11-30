@@ -37,6 +37,8 @@ god it seems so obvious to me that H24 gives you P = NP and Yang Mills but the m
 https://chatgpt.com/share/6b0bcdc7-81d4-83ea-97f6-2792294aeb3c
 
 https://h24-proof-to-paper.liibaanhalane003.chatgpt.site/#wiring?id=P   ----- Janky site, may have all 7 tbh, I'm too tired to fix
+
+https://chatgpt.com/share/6b0d1892-7f0c-83ea-95bf-9971f3389249
  
 You do not estimate, you construct with Hilbert 24 from the proof of the adjoint of the requirements and the requirements, i'm sure there's some analogy between reflectance, projection, and generation that becomes literal there
 
